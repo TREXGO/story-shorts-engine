@@ -1,0 +1,22 @@
+{
+ "name": "statue_guardian",
+ "role": "dungeon statue guardian (render at 2x via plan scale note)",
+ "height": 1.6,
+ "body_colors": {
+  "head": "#E0AC86",
+  "torso": "#E0AC86",
+  "left_arm": "#E0AC86",
+  "right_arm": "#E0AC86",
+  "left_leg": "#E0AC86",
+  "right_leg": "#E0AC86"
+ },
+ "face": "assets/generated/faces_classic/neutral.png",
+ "accessories": [
+  71242032892085
+ ],
+ "shirt": 5861582728,
+ "pants": 3890514537,
+ "power": "statue",
+ "trendy": true,
+ "based_on": "dex"
+}

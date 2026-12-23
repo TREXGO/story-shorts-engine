@@ -1,0 +1,1431 @@
+{
+  "trendy": true,
+  "cast": {
+    "hero": "shadow_hero",
+    "maya": "healer_maya",
+    "ryan": "fire_rival",
+    "statue": "statue_guardian"
+  },
+  "beats": [
+    {
+      "emotion": {
+        "hero": "worried",
+        "maya": "happy",
+        "ryan": "smirk"
+      },
+      "life": [
+        4,
+        2
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "maya": [
+          -4.5,
+          -1,
+          35
+        ],
+        "ryan": [
+          4.5,
+          -1,
+          -35
+        ]
+      },
+      "set": "school_front",
+      "text": "In this world, everyone is born with a power.",
+      "ui": [
+        {
+          "at": "w3",
+          "dur": 1.8,
+          "kind": "rank",
+          "over": "ryan",
+          "text": "[B-RANK]"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "worried",
+        "maya": "happy",
+        "ryan": "smirk"
+      },
+      "life": [
+        4,
+        2
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "maya": [
+          -4.5,
+          -1,
+          35
+        ],
+        "ryan": [
+          4.5,
+          -1,
+          -35
+        ]
+      },
+      "set": "school_front",
+      "text": "Your rank decides your whole life.",
+      "ui": [
+        {
+          "at": "w1",
+          "dur": 1.8,
+          "kind": "rank",
+          "over": "hero",
+          "text": "[E-RANK]"
+        }
+      ],
+      "do": [
+        {
+          "at": "w3",
+          "do": "emotion",
+          "emotion": "sad",
+          "who": "hero"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "worried",
+        "maya": "happy",
+        "ryan": "smirk"
+      },
+      "life": [
+        4,
+        2
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "maya": [
+          -4.5,
+          -1,
+          35
+        ],
+        "ryan": [
+          4.5,
+          -1,
+          -35
+        ]
+      },
+      "set": "school_front",
+      "text": "Hunters get fame, money, and respect.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "ryan",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "sad",
+        "ryan": "laugh"
+      },
+      "life": [
+        2,
+        1
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          4,
+          -1,
+          -40
+        ]
+      },
+      "set": "park",
+      "text": "And me? I was E-rank.",
+      "ui": [
+        {
+          "at": "w3",
+          "dur": 1.6,
+          "kind": "rank",
+          "over": "hero",
+          "text": "[E-RANK]"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "sad",
+        "ryan": "laugh"
+      },
+      "life": [
+        2,
+        1
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          4,
+          -1,
+          -40
+        ]
+      },
+      "set": "park",
+      "text": "The weakest hunter alive.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "top_down"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "sad",
+        "ryan": "laugh"
+      },
+      "life": [
+        2,
+        1
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          4,
+          -1,
+          -40
+        ]
+      },
+      "set": "park",
+      "text": "Even a slime once knocked me out.",
+      "do": [
+        {
+          "at": "w5",
+          "do": "fall",
+          "face": "dizzy",
+          "who": "hero"
+        }
+      ],
+      "ui": [
+        {
+          "at": "w5",
+          "dur": 1.4,
+          "kind": "score",
+          "over": "hero",
+          "text": "HP -99"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "sad",
+        "ryan": "laugh"
+      },
+      "life": [
+        2,
+        1
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          4,
+          -1,
+          -40
+        ]
+      },
+      "set": "park",
+      "text": "Ryan laughed. Why does he even try?",
+      "do": [
+        {
+          "at": "w2",
+          "do": "point",
+          "who": "ryan",
+          "xy": [
+            0,
+            0.5
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ryan",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "worried",
+        "maya": "worried",
+        "ryan": "smirk"
+      },
+      "life": [
+        3,
+        1
+      ],
+      "place": {
+        "hero": [
+          -2,
+          0.5,
+          25
+        ],
+        "maya": [
+          -5,
+          -1,
+          40
+        ],
+        "ryan": [
+          2.5,
+          0,
+          -25
+        ]
+      },
+      "set": "school_front",
+      "text": "But rent does not care about your rank.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "ots"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "worried",
+        "maya": "worried",
+        "ryan": "smirk"
+      },
+      "life": [
+        3,
+        1
+      ],
+      "place": {
+        "hero": [
+          -2,
+          0.5,
+          25
+        ],
+        "maya": [
+          -5,
+          -1,
+          40
+        ],
+        "ryan": [
+          2.5,
+          0,
+          -25
+        ]
+      },
+      "set": "school_front",
+      "text": "So when his party needed a bag carrier, I said yes.",
+      "ui": [
+        {
+          "at": "w2",
+          "dur": 2.0,
+          "kind": "quest",
+          "over": "hero",
+          "text": "QUEST: E-RANK DUNGEON"
+        }
+      ],
+      "do": [
+        {
+          "at": "w10",
+          "do": "pose",
+          "pose": {
+            "head.nod": 16,
+            "torso.pitch": 22
+          },
+          "who": "hero"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "maya": "worried",
+        "ryan": "smirk",
+        "statue": "blank"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          20
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -20
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "The dungeon was supposed to be easy.",
+      "ui": [
+        {
+          "at": "w1",
+          "dur": 2.0,
+          "kind": "system",
+          "over": "hero",
+          "text": "DUNGEON: RANK E - SAFE"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "reveal_push"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "maya": "worried",
+        "ryan": "smirk",
+        "statue": "blank"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          20
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -20
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "Stone halls. Old statues. Nothing alive.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "statue",
+          "style": "reveal_push"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "maya": "shock",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3,
+          0.5,
+          30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w12",
+          0.9
+        ],
+        [
+          "heartbeat",
+          "w13",
+          0.8
+        ]
+      ],
+      "text": "Then Maya touched a door that was not on the map.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "maya",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "maya": "shock",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3,
+          0.5,
+          30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w12",
+          0.9
+        ],
+        [
+          "heartbeat",
+          "w13",
+          0.8
+        ]
+      ],
+      "text": "The torches died, one by one.",
+      "vfx": [
+        {
+          "at": "w2",
+          "dur": 1.4,
+          "kind": "embers",
+          "power": "statue",
+          "who": "statue"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "maya": "shock",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3,
+          0.5,
+          30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w12",
+          0.9
+        ],
+        [
+          "heartbeat",
+          "w13",
+          0.8
+        ]
+      ],
+      "text": "And something in the dark started moving.",
+      "vfx": [
+        {
+          "at": "w5",
+          "dur": 1.6,
+          "kind": "glow_eyes",
+          "power": "statue",
+          "who": "statue"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "statue",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "ryan": "determined",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          -3.5,
+          1,
+          30
+        ],
+        "ryan": [
+          0,
+          1,
+          0
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "The statues were not statues.",
+      "ui": [
+        {
+          "at": "w1",
+          "dur": 2.0,
+          "kind": "warning",
+          "over": "statue",
+          "text": "WARNING: RANK ???"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "statue",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "fear",
+        "ryan": "determined",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          -3.5,
+          1,
+          30
+        ],
+        "ryan": [
+          0,
+          1,
+          0
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "Ryan attacked first. B-rank fire blast!",
+      "do": [
+        {
+          "at": "w3",
+          "do": "pose",
+          "pose": {
+            "rarm.swing": 92,
+            "torso.pitch": 14
+          },
+          "who": "ryan"
+        }
+      ],
+      "vfx": [
+        {
+          "at": "w3",
+          "dur": 0.7,
+          "kind": "charge",
+          "power": "fire",
+          "who": "ryan"
+        },
+        {
+          "at": "w5",
+          "dur": 0.55,
+          "kind": "fireball",
+          "power": "fire",
+          "target": "statue",
+          "who": "ryan"
+        },
+        {
+          "at": "w5",
+          "dur": 0.45,
+          "kind": "speed_lines",
+          "power": "fire",
+          "who": "ryan"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ryan",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "shock",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          -3.5,
+          1,
+          30
+        ],
+        "maya": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          2.5,
+          1,
+          -20
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "It did not even scratch it.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "ryan",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "shock",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          -3.5,
+          1,
+          30
+        ],
+        "maya": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          2.5,
+          1,
+          -20
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "Maya healed the fallen hunter.",
+      "vfx": [
+        {
+          "at": "w2",
+          "dur": 1.6,
+          "kind": "heal",
+          "power": "heal",
+          "who": "maya"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "maya",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "shock",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          -3.5,
+          1,
+          30
+        ],
+        "maya": [
+          0,
+          0.5,
+          0
+        ],
+        "ryan": [
+          2.5,
+          1,
+          -20
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "The statue watched her light.",
+      "vfx": [
+        {
+          "at": "w2",
+          "dur": 1.4,
+          "kind": "glow_eyes",
+          "power": "statue",
+          "who": "statue"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "statue",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w3",
+          1.0
+        ]
+      ],
+      "text": "Then every door slammed shut.",
+      "vfx": [
+        {
+          "at": "w3",
+          "dur": 0.6,
+          "kind": "shockwave",
+          "power": "statue",
+          "who": "statue"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w3",
+          1.0
+        ]
+      ],
+      "text": "A voice spoke from everywhere.",
+      "ui": [
+        {
+          "at": "w2",
+          "dur": 2.0,
+          "kind": "system",
+          "over": "hero",
+          "text": "SYSTEM: PLAYER DETECTED"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w3",
+          1.0
+        ]
+      ],
+      "text": "The weakest one. Finally.",
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "shock",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "sfx": [
+        [
+          "stone",
+          "w3",
+          1.0
+        ]
+      ],
+      "text": "The statues knelt. To me.",
+      "do": [
+        {
+          "at": "w2",
+          "do": "pose",
+          "pose": {
+            "head.nod": 20,
+            "torso.pitch": 26
+          },
+          "who": "statue"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "statue",
+          "style": "reveal_push"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "determined",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "The system gave me one choice.",
+      "ui": [
+        {
+          "at": "w2",
+          "dur": 2.4,
+          "kind": "choice",
+          "over": "hero",
+          "text": "ACCEPT SHADOW CLASS? YES / NO"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "determined",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "Refuse, and everyone here dies.",
+      "ui": [
+        {
+          "at": "w1",
+          "dur": 2.0,
+          "kind": "countdown",
+          "over": "hero",
+          "text": "10... 9... 8..."
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "determined",
+        "maya": "fear",
+        "ryan": "fear",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "look": "hall_night",
+      "place": {
+        "hero": [
+          0,
+          1,
+          0
+        ],
+        "maya": [
+          -3.5,
+          0,
+          30
+        ],
+        "ryan": [
+          3.5,
+          0,
+          -30
+        ],
+        "statue": [
+          0,
+          -7,
+          0
+        ]
+      },
+      "set": "maze_hall",
+      "text": "So I pressed yes.",
+      "vfx": [
+        {
+          "at": "w3",
+          "dur": 0.7,
+          "kind": "charge",
+          "power": "shadow",
+          "who": "hero"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "punch_close"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "glow_eye",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "statue": [
+          0,
+          -8,
+          180
+        ]
+      },
+      "set": "baseplate_night",
+      "text": "And the weakest hunter alive stood up different.",
+      "ui": [
+        {
+          "at": "w6",
+          "dur": 2.2,
+          "kind": "system",
+          "over": "hero",
+          "text": "CLASS: SHADOW - RANK: ???"
+        }
+      ],
+      "vfx": [
+        {
+          "at": "w5",
+          "kind": "impact_flash",
+          "power": "shadow",
+          "who": "hero"
+        },
+        {
+          "at": "w5",
+          "dur": 2.2,
+          "kind": "aura",
+          "power": "shadow",
+          "who": "hero"
+        },
+        {
+          "at": "w5",
+          "dur": 0.8,
+          "kind": "shockwave",
+          "power": "shadow",
+          "who": "hero"
+        },
+        {
+          "at": "w6",
+          "dur": 0.5,
+          "kind": "speed_lines",
+          "power": "shadow",
+          "who": "hero"
+        },
+        {
+          "at": "w6",
+          "dur": 1.6,
+          "kind": "embers",
+          "power": "shadow",
+          "who": "hero"
+        }
+      ],
+      "do": [
+        {
+          "at": "w6",
+          "do": "pose",
+          "pose": {
+            "head.nod": 24,
+            "torso.pitch": 30
+          },
+          "who": "statue"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "hero_low"
+        }
+      ]
+    },
+    {
+      "emotion": {
+        "hero": "glow_eye",
+        "statue": "amber_eye"
+      },
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "hero": [
+          0,
+          0.5,
+          0
+        ],
+        "statue": [
+          0,
+          -8,
+          180
+        ]
+      },
+      "set": "baseplate_night",
+      "text": "Part two? Comment shadow.",
+      "ui": [
+        {
+          "at": "w1",
+          "dur": 2.2,
+          "kind": "comment",
+          "over": "hero",
+          "text": "PART 2? Comment SHADOW"
+        }
+      ],
+      "vfx": [
+        {
+          "at": "w1",
+          "dur": 1.8,
+          "kind": "aura",
+          "power": "shadow",
+          "who": "hero"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "hero",
+          "style": "punch_close"
+        }
+      ]
+    }
+  ]
+}

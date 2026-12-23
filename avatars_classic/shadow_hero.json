@@ -1,0 +1,22 @@
+{
+ "name": "shadow_hero",
+ "role": "E-rank hero, secret shadow power (locked hero design)",
+ "height": 1.05,
+ "body_colors": {
+  "head": "#8D5A3B",
+  "torso": "#8D5A3B",
+  "left_arm": "#8D5A3B",
+  "right_arm": "#8D5A3B",
+  "left_leg": "#8D5A3B",
+  "right_leg": "#8D5A3B"
+ },
+ "face": "assets/generated/faces_classic/neutral.png",
+ "accessories": [
+  78195816190825
+ ],
+ "shirt": 2072082108,
+ "pants": 4158128641,
+ "power": "shadow",
+ "trendy": true,
+ "based_on": "kai"
+}
